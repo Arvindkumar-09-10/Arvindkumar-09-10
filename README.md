@@ -128,7 +128,7 @@ Cloud Computing               ████████░░░░░░░░�
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Arvindkumar-09-10&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Arvindkumar-09-10&theme=tokyonight&hide_border=true&v=2" alt="GitHub Streak" />
 </p>
 
 ---
