@@ -18,7 +18,7 @@
 * 🎓 B.Tech student specializing in **Computer Science & Engineering (Artificial Intelligence & Machine Learning)**
 * 🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning and Computer Vision**
 * 📱 Exploring **Android and Flutter application development**
-* 💻 Experienced with **Python, Java, C**
+* 💻 Experienced with **Python, Java, HTML**
 * 🧠 Currently improving my skills in **AI/ML, Deep Learning and software development**
 * 🚀 I enjoy building practical projects that solve real-world problems
 * 📫 Reach me at **[aravind59758@gmail.com](mailto:aravind59758@gmail.com)**
@@ -76,7 +76,6 @@ Flutter • Dart • Firebase
 <p align="left">
 <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/></a>
 <a href="https://www.java.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" height="45" alt="Java"/></a>
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="45" height="45" alt="C"/></a>
 </p>
 
 ### 🤖 AI / ML / Data Science
@@ -92,7 +91,6 @@ Flutter • Dart • Firebase
 <a href="https://developer.android.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="45" height="45" alt="Android"/></a>
 <a href="https://flutter.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter"/></a>
 <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/></a>
-<a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/></a>
 <a href="https://www.w3.org/html/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="45" height="45" alt="HTML5"/></a>
 <a href="https://www.w3.org/Style/CSS/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="45" height="45" alt="CSS3"/></a>
 </p>
@@ -132,7 +130,7 @@ Cloud Computing               ████████░░░░░░░░�
 
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=https://github.com/Arvindkumar-09-10&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 
@@ -160,10 +158,10 @@ Cloud Computing               ████████░░░░░░░░�
   <a href="mailto:aravind59758@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/https://github.com/Arvindkumar-09-10">
+  <a href="https://github.com/Arvindkumar-09-10">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/www.linkedin.com/in/arvindkumar-deshaboina/">
+  <a href="linkedin.com/in/arvindkumar-deshaboina">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
