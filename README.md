@@ -161,7 +161,7 @@ Cloud Computing               ████████░░░░░░░░�
   <a href="https://github.com/Arvindkumar-09-10">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="linkedin.com/in/arvindkumar-deshaboina">
+  <a href="www.linkedin.com/in/arvindkumar-deshaboina">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
